@@ -1,0 +1,81 @@
+% !TeX program = xelatex
+% !TeX encoding = UTF-8
+\documentclass[UTF8,openany,fontset=fandol]{ctexbook}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{indentfirst}
+\usepackage{tikz}
+\usepackage{needspace}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[unicode,hidelinks]{hyperref}
+\ctexset{chapter={name={},number=\arabic{chapter},afterindent=true},section={name={},number=\thechapter.\arabic{section},afterindent=true},subsection={name={},number=\thesection.\arabic{subsection},afterindent=true}}
+\hypersetup{pdftitle={高中数学教程 v0.18: 第一章 集合与常用逻辑用语, 第二章 一元二次函数、方程和不等式, 第三章 函数的概念与性质, 第四章 指数函数与对数函数, 第五章 三角函数},pdfsubject={第一章至第五章}}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{2}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\linespread{1.25}
+\setlength{\lineskip}{4pt}
+\setlength{\lineskiplimit}{3pt}
+\newtheoremstyle{chinesetextbook}{0pt}{0pt}{\normalfont}{\parindent}{\bfseries}{}{1em}{\thmname{#1}\thmnumber{#2}\thmnote{ (#3)}}
+\theoremstyle{chinesetextbook}
+\newtheorem*{definition}{定义}
+\newtheorem{example}{例}[section]
+\newtheorem{theorem}{定理}[section]
+\newtheorem{proposition}{命题}[section]
+\newtheorem{corollary}{推论}[section]
+\newtheorem{extthm}{拓展结论}[section]
+\renewcommand{\theextthm}{\arabic{extthm}}
+\newenvironment{extension}[1]{\begin{extthm}[#1; 选学]}{\end{extthm}}
+\newcommand{\extsol}[1]{\par\indent\textbf{另解 (用#1).} }
+\renewcommand{\theexample}{\arabic{example}}
+\renewcommand{\thetheorem}{\arabic{theorem}}
+\renewcommand{\theproposition}{\arabic{proposition}}
+\renewcommand{\thecorollary}{\arabic{corollary}}
+\newenvironment{cnproof}{\par\indent\textbf{证明:} \ignorespaces}{\par}
+\newcommand{\analysis}{\par\indent\textbf{分析:} }
+\newcommand{\solution}{\par\indent\textbf{解:} }
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\let\cleardoublepage\clearpage
+\begin{document}
+\raggedbottom
+\frontmatter
+\tableofcontents
+\mainmatter
+\chapter{集合与常用逻辑用语}
+\input{section11.tex}
+\input{section12.tex}
+\input{section13.tex}
+\input{section14.tex}
+\input{section15.tex}
+\input{chapter1-review.tex}
+\clearpage
+\chapter{一元二次函数、方程和不等式}
+\input{section21.tex}
+\input{section22.tex}
+\input{section23.tex}
+\input{chapter2-review.tex}
+\chapter{函数的概念与性质}
+\input{section31.tex}
+\input{section32.tex}
+\input{section33.tex}
+\input{section34.tex}
+\input{chapter3-review.tex}
+\chapter{指数函数与对数函数}
+\input{section41.tex}
+\input{section42.tex}
+\input{section43.tex}
+\input{section44.tex}
+\input{section45.tex}
+\input{chapter4-review.tex}
+\chapter{三角函数}
+\input{section51.tex}
+\input{section52.tex}
+\input{section53.tex}
+\input{section54.tex}
+\input{section55.tex}
+\input{section56.tex}
+\input{section57.tex}
+\input{chapter5-review.tex}
+\end{document}
